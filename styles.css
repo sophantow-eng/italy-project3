@@ -1,0 +1,67 @@
+// ...existing code...
+  <style>
+    :root{
+      --brand-1: #CC561E;
+      --brand-2: #FF5555;
+      --muted: #777;
+      --card: #fff;
+      --glass: rgba(255,255,255,0.7);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: "Sarabun", Arial, sans-serif; background: linear-gradient(180deg,#fffaf0,#f7f3ef);
+      padding:30px; color:#222;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    .app {
+      max-width:1100px; margin: auto; display:grid; grid-template-columns: 1fr 360px; gap:24px; align-items:start;
+    }
+
++   /* drinks: friendlier, responsive grid + compact card style */
++   .drinks-grid{
++     display: grid;
++     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
++     gap:10px;
++     margin-top:10px;
++     align-items: start;
++   }
++   .drinks-grid .card{
++     padding:10px;
++     flex-direction:column;
++     align-items:center;
++     text-align:center;
++     cursor:pointer;
++   }
++   .drinks-grid .thumb{ width:64px; height:64px; margin-bottom:8px; }
++   .drinks-grid .meta h3{ font-size:14px; margin:0; }
++   .drinks-grid .meta p{ display:none; } /* hide descriptions to keep compact */
++
+// ...existing code...
+  </style>
+// ...existing code...
+      <div class="section-title">เครื่องดื่ม</div>
+-    <div class="grid" style="grid-template-columns:repeat(4,1fr); margin-top:10px">
++    <!-- improved drinks grid -->
++    <div class="grid drinks-grid">
+      <div class="card" data-name="น้ำเปล่า" data-price="25">
+        <div class="thumb"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHU9So2-pGYEuWrrPj7NbiGt2XCd9lubaZQ&s" alt="water"></div>
+        <div class="meta"><h3>น้ำเปล่า <span class="price">25 ฿</span></h3></div>
+      </div>
+
+      <div class="card" data-name="โค้ก" data-price="35">
+        <div class="thumb"><img src="https://gda.thai-tba.or.th/wp-content/uploads/2019/11/coke-less-sugar-pet-2-l-e1574412687655.jpg" alt="coke"></div>
+        <div class="meta"><h3>โค้ก <span class="price">35 ฿</span></h3></div>
+      </div>
+
+      <div class="card" data-name="อิตาเลียนโซดา" data-price="40">
+        <div class="thumb"><img src="https://c.min.ms/t/d/member/c/42/42748/pagegallery/1541997946/39855f8e.jpg" alt="soda"></div>
+        <div class="meta"><h3>อิตาเลียนโซดา <span class="price">40 ฿</span></h3></div>
+      </div>
+      
+      <div class="card" data-name="ชามะนาว" data-price="50">
+        <div class="thumb"><img src="https://www.1376delivery.com/productimages/9227_Lemon%20Iced%20Tea.jpg" alt="tea"></div>
+        <div class="meta"><h3>ชามะนาว <span class="price">50 ฿</span></h3></div>
+      </div>
+    </div>
+// ...existing code...
